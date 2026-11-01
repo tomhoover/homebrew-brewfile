@@ -86,8 +86,6 @@ brew "git-annex"
 brew "git-delta"
 # Blazing fast terminal-ui for git written in rust
 brew "gitui"
-# Network related modules for glib
-brew "glib-networking"
 # Command-line option parsing utility
 brew "gnu-getopt"
 # GNU implementation of the famous stream editor
@@ -158,8 +156,6 @@ brew "ocrmypdf"
 brew "ollama", restart_service: :changed
 # Bash completion for open
 brew "open-completion"
-# GTK+ library to embed OpenStreetMap maps
-brew "osm-gps-map"
 # Shell command parallelization utility
 brew "parallel"
 # Pinentry for GPG on Mac
@@ -200,6 +196,8 @@ brew "syncthing"
 brew "tag"
 # Tool Command Language
 brew "tcl-tk"
+# Self host a DNS server for privacy & security
+brew "technitium-dns", restart_service: :changed
 # Text interface for Git repositories
 brew "tig"
 # Terminal multiplexer
@@ -333,8 +331,6 @@ cask "macdown-3000"
 cask "macfuse"
 # Open-source Dropbox client
 cask "maestral"
-# VPN client
-cask "mullvad-vpn"
 # Photo organiser
 cask "mylio"
 # Knowledge base that works on top of a local folder of plain text Markdown files
