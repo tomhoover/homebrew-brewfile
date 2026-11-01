@@ -4,12 +4,12 @@ tap "kha7iq/tap"
 tap "moghtech/komodo", trusted: { formulae: ["periphery"] }
 tap "steipete/tap"
 tap "tomhoover/komodo"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Bourne-Again SHell, a UNIX command interpreter
 brew "bash"
 # Programmable completion for Bash 4.2+
 brew "bash-completion@2"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # General-purpose data compression with high compression ratio
@@ -24,8 +24,6 @@ brew "boost"
 brew "btop"
 # Core application library for C
 brew "glib"
-# Easily download, build, install, upgrade, and uninstall Python packages
-brew "python-setuptools"
 # AV1 encoder
 brew "svt-av1"
 # Play, record, convert, and stream select audio and video codecs
@@ -134,6 +132,8 @@ brew "mas"
 brew "mbedtls"
 # Fast and user friendly build system
 brew "meson"
+# Easily download, build, install, upgrade, and uninstall Python packages
+brew "python-setuptools"
 # Terminal-based visual file manager
 brew "midnight-commander"
 # High Performance, Kubernetes Native Object Storage
@@ -202,6 +202,8 @@ brew "starship"
 brew "stow"
 # Version control system designed to be a better CVS
 brew "subversion"
+# Self host a DNS server for privacy & security
+brew "technitium-dns", restart_service: :changed
 # User interface to the TELNET protocol
 brew "telnet"
 # OCR (Optical Character Recognition) engine
