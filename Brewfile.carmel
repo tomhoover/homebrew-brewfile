@@ -1,0 +1,247 @@
+tap "haimgel/tools"
+tap "homebrew/core"
+tap "kha7iq/tap"
+tap "moghtech/komodo"
+tap "tobi/try", "https://github.com/tobi/try", trusted: true
+tap "tomhoover/git-wt"
+tap "tomhoover/komodo", trusted: { formulae: ["periphery"] }
+# Bourne-Again SHell, a UNIX command interpreter
+brew "bash"
+# Programmable completion for Bash 4.2+
+brew "bash-completion@2"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
+# Resource monitor. C++ version and continuation of bashtop and bpytop
+brew "btop"
+# Color-highlighted diff(1) output
+brew "colordiff"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# Get a file from an HTTP, HTTPS or FTP server
+brew "curl"
+# Good-lookin' diffs with diff-highlight and more
+brew "diff-so-fancy"
+# LCS based diff highlighting tool to ease code review from your terminal
+brew "diffr"
+# Like neofetch, but much faster because written mostly in C
+brew "fastfetch"
+# Identify or delete duplicate files
+brew "fdupes"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GNU awk utility
+brew "gawk"
+# GitHub command-line tool
+brew "gh"
+# Distributed revision control system
+brew "git"
+# GNU implementation of the famous stream editor
+brew "gnu-sed"
+# GNU version of the tar archiving utility
+brew "gnu-tar"
+# GNU Privacy Guard (OpenPGP)
+brew "gnupg"
+# Colorize logfiles and command output
+brew "grc"
+# GNU grep, egrep and fgrep
+brew "grep"
+# Cross-platform program for developing Haskell projects
+brew "haskell-stack"
+# Easy plain text accounting with command-line, terminal and web UIs
+brew "hledger"
+# Add GitHub support to git on the command-line
+brew "hub"
+# Tool to measure maximum TCP and UDP bandwidth
+brew "iperf"
+# Duplicate file finder and an enhanced fork of 'fdupes'
+brew "jdupes"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
+# User-friendly front-end to ssh-agent(1)
+brew "keychain"
+# Bash completion for Launchctl
+brew "launchctl-completion"
+# Simple terminal UI for git commands
+brew "lazygit"
+# Mac App Store command-line interface
+brew "mas"
+# Terminal-based visual file manager
+brew "midnight-commander"
+# Remote terminal application
+brew "mosh"
+# Multiple Repository management tool
+brew "mr"
+# NCurses Disk Usage
+brew "ncdu"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
+# Create, run, and share large language models (LLMs)
+brew "ollama", restart_service: :changed
+# Shell command parallelization utility
+brew "parallel"
+# Pinentry for GPG on Mac
+brew "pinentry-mac"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# Extremely fast tool to remove dupes and other lint from your filesystem
+brew "rmlint"
+# Utility that provides fast incremental file transfer
+brew "rsync"
+# Static analysis and lint tool, for (ba)sh scripts
+brew "shellcheck"
+# Autoformat shell script source code
+brew "shfmt"
+# Monitors sleep, wakeup, and idleness of a Mac
+brew "sleepwatcher", restart_service: :changed
+# SMART hard drive monitoring
+brew "smartmontools"
+# Add a public key to a remote machine's authorized_keys file
+brew "ssh-copy-id"
+# Cross-shell prompt for astronauts
+brew "starship"
+# Organize software neatly under a single directory tree (e.g. /usr/local)
+brew "stow"
+# Self host a DNS server for privacy & security
+brew "technitium-dns", restart_service: :changed
+# Text interface for Git repositories
+brew "tig"
+# Terminal multiplexer
+brew "tmux"
+# Command-line interface to the freedesktop.org trashcan
+brew "trash-cli"
+# Display directories as trees (with optional color/HTML output)
+brew "tree"
+# Config manager based on git
+brew "vcsh"
+# Vi 'workalike' with many additional features
+brew "vim"
+# Executes a program periodically, showing output fullscreen
+brew "watch"
+# Internet file retriever
+brew "wget"
+# Blazing fast terminal file manager written in Rust, based on async I/O
+brew "yazi"
+# Tool for managing your YubiKey configuration
+brew "ykman"
+# Shell extension to navigate your filesystem faster
+brew "zoxide"
+# Additional completion definitions for zsh
+brew "zsh-completions"
+# An utility to watch for USB device connect/disconnect events and switch display inputs via DDC/CI.
+brew "haimgel/tools/display_switch", trusted: true
+# PingMe is a CLI tool which provides the ability to send messages or alerts to multiple messaging platforms.
+brew "kha7iq/tap/pingme", trusted: true
+# Agent to connect with Komodo Core
+brew "moghtech/komodo/periphery", trusted: true
+# Lightweight git worktree wrapper with consistent naming convention
+brew "tomhoover/git-wt/git-wt", trusted: true
+# Password manager that keeps all passwords secure behind one password
+cask "1password"
+# Command-line interface for 1Password
+cask "1password-cli"
+# Application launcher and productivity software
+cask "alfred"
+# Web browser focusing on privacy
+cask "brave-browser"
+# Utility that prevents the system from going to sleep
+cask "caffeine"
+# OpenAI's official ChatGPT desktop app
+cask "chatgpt"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Disk space visualiser
+cask "daisydisk"
+# Browser for SQLite databases
+cask "db-browser-for-sqlite"
+# Universal database tool and SQL client
+cask "dbeaver-community"
+# Collect, organise, edit and annotate documents
+cask "devonthink"
+# Cloud backup tool
+cask "duplicacy-cli"
+# Web browser
+cask "firefox"
+# Offline voice-to-text dictation app with AI enhancement
+cask "fluidvoice"
+# Monospaced coding typeface with ligatures for programming operators
+cask "font-fira-code"
+# Fira Code patched with Nerd Fonts developer icons
+cask "font-fira-code-nerd-font"
+# GNU collection of multilingual serif, sans serif and monospaced fonts
+cask "font-freefont"
+# Monospaced coding typeface developed with low-vision programmers
+cask "font-intel-one-mono"
+# Iosevka patched with Nerd Fonts developer icons
+cask "font-iosevka-nerd-font"
+# Iosevka Term patched with Nerd Fonts developer icons
+cask "font-iosevka-term-nerd-font"
+# Monospaced coding face with a tall lowercase and programming ligatures
+cask "font-jetbrains-mono"
+# JetBrains Mono patched with Nerd Fonts developer icons
+cask "font-jetbrains-mono-nerd-font"
+# Monospaced Adobe typeface designed for coding
+cask "font-source-code-pro"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
+cask "font-symbols-only-nerd-font"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
+# Git GUI
+cask "gitx"
+# Genealogy software
+cask "gramps"
+# Automated organisation
+cask "hazel"
+# Menu bar manager
+cask "jordanbaird-ice@beta"
+# Keyboard customiser
+cask "karabiner-elements"
+# End-to-end encryption software
+cask "keybase"
+# Automation software
+cask "keyboard-maestro"
+# Host-based application firewall
+cask "little-snitch"
+# Markdown editor with live preview and syntax highlighting
+cask "macdown-3000"
+# File system integration
+cask "macfuse"
+# Open-source Dropbox client
+cask "maestral"
+# Spreadsheet software
+cask "microsoft-excel"
+# Knowledge base that works on top of a local folder of plain text Markdown files
+cask "obsidian"
+# Local-first alternative to Logitech Options+ for HID++ devices
+cask "openlogi"
+# AI usage tracker for Cursor, Claude Code, Codex, Copilot and more
+cask "openusage"
+# ZFS driver and utilities
+cask "openzfs"
+# Replacement for Docker Desktop
+cask "orbstack"
+# G-code generator for 3D printers
+cask "orcaslicer"
+# Visual client for Helix Core
+cask "p4v"
+# IDE for professional Python development
+cask "pycharm"
+# File sync and share software
+cask "resilio-sync"
+# Mesh VPN based on WireGuard
+cask "tailscale-app"
+# Messaging app with a focus on speed and security
+cask "telegram"
+mas "1Password for Safari", id: 1569813296
+mas "AJA System Test Lite", id: 1092006274
+mas "AmorphousDiskMark", id: 1168254295
+mas "Blackmagic Disk Speed Test", id: 425264550
+mas "Drafts", id: 1435957248
+mas "GarageBand", id: 682658836
+mas "iMovie", id: 408981434
+mas "Keynote", id: 361285480
+mas "Numbers", id: 361304891
+mas "Obsidian Web Clipper", id: 6720708363
+mas "Pages", id: 361309726
+mas "PCalc", id: 403504866
+mas "PDFgear", id: 6469021132
+npm "corepack"
