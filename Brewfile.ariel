@@ -1,7 +1,5 @@
 tap "darrylmorley/whatcable"
 tap "haimgel/tools"
-tap "homebrew/cask"
-tap "homebrew/core"
 tap "kha7iq/tap"
 tap "moghtech/komodo", trusted: { formulae: ["periphery"] }
 tap "nikitabobko/tap", trusted: { casks: ["aerospace"] }
@@ -280,15 +278,25 @@ cask "firefox"
 cask "fluidvoice"
 # Screen colour temperature controller
 cask "flux-app"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# GNU collection of multilingual serif, sans serif and monospaced fonts
 cask "font-freefont"
+# Monospaced coding typeface developed with low-vision programmers
 cask "font-intel-one-mono"
+# Iosevka patched with Nerd Fonts developer icons
 cask "font-iosevka-nerd-font"
+# Iosevka Term patched with Nerd Fonts developer icons
 cask "font-iosevka-term-nerd-font"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Monospaced Adobe typeface designed for coding
 cask "font-source-code-pro"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
 # 3D parametric modeller
 cask "freecad"
