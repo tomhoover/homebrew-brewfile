@@ -268,10 +268,15 @@ cask "discord"
 cask "duplicacy-cli"
 # Cloud backup tool
 cask "duplicacy-web-edition"
+# Monospaced coding typeface developed with low-vision programmers
 cask "font-intel-one-mono"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Monospaced Adobe typeface designed for coding
 cask "font-source-code-pro"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
