@@ -8,10 +8,10 @@ tap "tomhoover/komodo"
 brew "bash"
 # Programmable completion for Bash 4.2+
 brew "bash-completion@2"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # General-purpose data compression with high compression ratio
 brew "xz"
 # Double-entry accounting tool that works on plain text files
@@ -289,7 +289,7 @@ cask "keybase"
 # Automation software
 cask "keyboard-maestro"
 # Host-based application firewall
-cask "little-snitch"
+cask "little-snitch@6"
 # File system integration
 cask "macfuse"
 # Knowledge base that works on top of a local folder of plain text Markdown files
