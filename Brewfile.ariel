@@ -1,5 +1,6 @@
 tap "darrylmorley/whatcable"
 tap "haimgel/tools"
+tap "homebrew/cask"
 tap "homebrew/core"
 tap "kha7iq/tap"
 tap "moghtech/komodo", trusted: { formulae: ["periphery"] }
